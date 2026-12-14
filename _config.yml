@@ -15,7 +15,7 @@ timezone: America/Sao_Paulo
 whatsapp: "5521972886431"
 whatsapp_display: "(21) 97288-6431"
 email: "contato@paulohlima.com.br"
-instagram: "https://instagram.com/paulohlimaoficial"
+instagram: "https://www.instagram.com/paulohlimaoficial"
 
 plugins:
   - jekyll-seo-tag

@@ -13,7 +13,7 @@ const OUT = path.resolve(__dirname, '..', 'assets', 'video');
 const FILMES = [
   // [arquivo, slug, título, marca, estação, link do YouTube (opcional)]
   // Datas de publicação (usadas no dado estruturado de vídeo) ficam em DATAS abaixo: 2023–2024, a partir da data dos arquivos.
-  ['YOUTUBE_ZINZANE_FASHION_FILM_10_out.mp4', 'zinzane-fashion-film', 'Coleção Momentos', 'Zinzane', 'Verão 2023', 'https://youtu.be/VsnwjPcjmwc'],
+  ['YOUTUBE_ZINZANE_FASHION_FILM_10_out.mp4', 'zinzane-fashion-film', 'Coleção Momentos', 'Zinzane', 'Verão 2023', 'https://www.youtube.com/watch?v=VsnwjPcjmwc'],
   ['ALMA COLORIDA - FF ATLANTICA.mp4', 'atlantica-alma-colorida', 'Alma Colorida', 'Toalhas Atlântica', 'Verão 2025'],
   ['OH BEACH - 01.mp4', 'oh-beach-verao-2025', 'Reels · versão longa', 'Oh Beach', 'Verão 2025'],
   ['OH BEACH - 01 (1).mp4', 'oh-beach-verao-2025-curto', 'Reels · versão curta', 'Oh Beach', 'Verão 2025'],

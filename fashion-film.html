@@ -79,7 +79,7 @@ redirect_from:
       "duration": "PT{{ minutos }}M{{ segundos }}S",
       "contentUrl": {{ base | append: '/assets/video/' | append: f.slug | append: '.mp4' | jsonify }},
       {%- if f.youtube != '' %}
-      "embedUrl": {{ f.youtube | replace: 'https://youtu.be/', 'https://www.youtube.com/embed/' | jsonify }},
+      "embedUrl": {{ f.youtube | replace: 'https://www.youtube.com/watch?v=', 'https://www.youtube.com/embed/' | jsonify }},
       {%- endif %}
       "inLanguage": "pt-BR"
     }{% unless forloop.last %},{% endunless %}

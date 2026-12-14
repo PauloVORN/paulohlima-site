@@ -51,6 +51,7 @@
       "image": {{ base | append: '/assets/img/og/og-paulohlima.jpg' | jsonify }},
       "email": {{ site.email | jsonify }},
       "telephone": "+{{ site.whatsapp }}",
+      "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
       "areaServed": { "@type": "City", "name": "Rio de Janeiro" },
       "founder": { "@id": {{ base | append: '/#paulo' | jsonify }} },
       "sameAs": [{{ site.instagram | jsonify }}]
